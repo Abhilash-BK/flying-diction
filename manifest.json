@@ -1,11 +1,11 @@
 {
-    "manifest_version":3,
-    "name":"Flying-Diction",
-    "version":0.1,
-    "containt_scripts":[
-        {
-            "matches":["<all URLS"], ".js":["content.js"]
-        }
-    ]
-
+  "manifest_version": 3,
+  "name": "Flying Diction",
+  "version": "1.0",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
 }
