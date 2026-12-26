@@ -1,0 +1,11 @@
+{
+    "manifest_version":3,
+    "name":"Flying-Diction",
+    "version":0.1,
+    "containt_scripts":[
+        {
+            "matches":["<all URLS"], ".js":["content.js"]
+        }
+    ]
+
+}
